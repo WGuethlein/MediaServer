@@ -5,7 +5,9 @@ services:
       interval: 15s
       timeout: 5s
       retries: 5
-      start_period: 30s
+      # Cold boot after power loss: LAPI took ~100 s (2026-12-08); 30 s made compose fail and Traefik never started.
+      start_period: 180s
+      start_interval: 5s
     container_name: crowdsec
     image: crowdsecurity/crowdsec:v1.8.2
     restart: unless-stopped
