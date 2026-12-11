@@ -1,7 +1,7 @@
 services:
   gtnh:
     container_name: gtnh
-    image: itzg/minecraft-server:java25@sha256:b660e538bf8b25ea4a2608d667fab21e11c381cba66c85477bb466191b90f620
+    image: itzg/minecraft-server:java25@sha256:6225a48a0a84e68df687d1c521397a895902f9130da9d017f1ba66f8e76f042a
     restart: unless-stopped
     tty: true
     stdin_open: true
