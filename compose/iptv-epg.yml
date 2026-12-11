@@ -6,7 +6,7 @@
 services:
   iptv-epg:
     container_name: iptv-epg
-    image: ghcr.io/iptv-org/epg:master@sha256:326457c96dcd9eed10d22b0971888b093db59d7a508a989c67a25a4f4be89c05
+    image: ghcr.io/iptv-org/epg:master@sha256:b47359be371eee9ddeca2bc994ca4ab1fa40a6132fbc881f4450f426f2d0e10e
     restart: unless-stopped
     security_opt:
       - no-new-privileges:true
