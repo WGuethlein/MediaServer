@@ -1,7 +1,7 @@
 services:
   listenarr:
     container_name: listenarr
-    image: therobbiedavis/listenarr:canary@sha256:f1d58097eaf846da72fa09e832ab9e6adfd4960b90c4861ac12a3d8d3c6b641b
+    image: therobbiedavis/listenarr:canary@sha256:928ef82841a7ad24f4da581527957670694c7a45208c064cbcf864a403482438
     restart: unless-stopped
     security_opt:
       - no-new-privileges:true
