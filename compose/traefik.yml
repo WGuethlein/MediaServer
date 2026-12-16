@@ -8,8 +8,10 @@ services:
     depends_on:
       socket-proxy:
         condition: service_healthy
+      # started, not healthy: CrowdSec can exit/restart at boot while DNS is down, and Compose then never
+      # starts Traefik (2026-12-08, 2026-12-15). Until LAPI answers, the bouncer returns 403.
       crowdsec:
-        condition: service_healthy
+        condition: service_started
     networks:
       t3_proxy:
         ipv4_address: ${TRAEFIK_IP}
